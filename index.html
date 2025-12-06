@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anas El Malyari | Portfolio</title>
+    <meta name="description" content="Portfolio d'Anas El Malyari, Étudiant en Ingénierie Informatique et Réseaux.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Anas EL MALYARI</a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link" data-i18n="nav.about">À propos</a>
+                <a href="#skills" class="nav-link" data-i18n="nav.skills">Compétences</a>
+                <a href="#projects" class="nav-link" data-i18n="nav.projects">Projets</a>
+                <a href="#contact" class="nav-link btn-featured" data-i18n="nav.contact">Contact</a>
+                <div class="lang-switch">
+                    <button class="lang-btn active" data-lang="fr" aria-label="Français">
+                        <img src="https://flagcdn.com/w40/fr.png" alt="FR">
+                    </button>
+                    <button class="lang-btn" data-lang="en" aria-label="English">
+                        <img src="https://flagcdn.com/w40/gb.png" alt="EN">
+                    </button>
+                </div>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="greeting" data-i18n="hero.greeting">Bonjour, je suis</span>
+                <h1 class="name">Anas El Malyari</h1>
+                <h2 class="title" data-i18n="hero.role">Étudiant en Ingénierie Informatique et Réseaux</h2>
+                <p class="description" data-i18n="hero.desc">
+                    Spécialisé en développement logiciel et architectures backend.
+                    Passionné par la création de solutions robustes avec Java, Spring Boot et les technologies modernes.
+                </p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn primary" data-i18n="hero.btn_projects">Voir mes projets</a>
+                    <a href="https://github.com/El-Malyari-Anas" target="_blank" class="btn secondary"><i
+                            class="fab fa-github"></i> GitHub</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="img-wrapper">
+                    <img src="assets/images/profile.jpg" alt="Anas El Malyari">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about.title">À Propos</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-i18n="about.p1">
+                        Étudiant en cinquième année de génie informatique à l'EMSI, je suis passionné par l'informatique
+                        et les nouvelles technologies.
+                        Mon parcours m'a permis d'acquérir de solides compétences en <strong>Java</strong>,
+                        <strong>Spring Boot</strong>, et en conception <strong>UML</strong>.
+                    </p>
+                    <p data-i18n="about.p2">
+                        Actuellement à la recherche d'un stage PFE en développement Java pour mettre en pratique mes
+                        compétences et contribuer à des projets techniques innovants.
+                    </p>
+
+                    <div class="education-card">
+                        <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="edu-details">
+                            <h3 data-i18n="about.school">EMSI – École Marocaine des Sciences de l'Ingénieur</h3>
+                            <p class="edu-degree" data-i18n="about.degree">Cinquième année en génie informatique et
+                                réseaux</p>
+                            <span class="edu-year" data-i18n="about.year">Diplôme prévu : 2026 | Marrakech, Maroc</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label" data-i18n="about.stats.years">Années d'études spécialisées</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label" data-i18n="about.stats.projects">Projets Majeurs</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">4</span>
+                        <span class="stat-label" data-i18n="about.stats.langs">Langues Parlées</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title" data-i18n="skills.title">Compétences et Expertise</h2>
+
+            <div class="skills-grid">
+                <!-- Development -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> <span data-i18n="skills.dev">Développement</span></h3>
+                    <div class="tags">
+                        <span class="tag">Java</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">C / C++</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">PHP</span>
+                    </div>
+                </div>
+
+                <!-- Backend & Frameworks -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-layer-group"></i> <span data-i18n="skills.backend">Backend & Frameworks</span>
+                    </h3>
+                    <div class="tags">
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">Django</span>
+                        <span class="tag">Spring Data JPA</span>
+                    </div>
+                </div>
+
+                <!-- Data & AI -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> <span data-i18n="skills.data">Data & AI</span></h3>
+                    <div class="tags">
+                        <span class="tag">MySQL</span>
+                        <span class="tag">SQL Server</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">Scikit-learn</span>
+                        <span class="tag">TensorFlow</span>
+                    </div>
+                </div>
+
+                <!-- DevOps & Tools -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> <span data-i18n="skills.devops">DevOps & Outils</span></h3>
+                    <div class="tags">
+                        <span class="tag">Docker</span>
+                        <span class="tag">Kubernetes</span>
+                        <span class="tag">Git / CI/CD</span>
+                        <span class="tag">Postman</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="projects.title">Projets Récents</h2>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="fas fa-briefcase project-icon"></i>
+                            <span class="project-year">2025</span>
+                        </div>
+                        <h3 class="project-title" data-i18n="projects.p1.title">Application web de marché freelance</h3>
+                        <p class="project-subtitle" data-i18n="projects.p1.subtitle">Hay2Agency | Full-Stack Dev</p>
+                        <p class="project-desc" data-i18n="projects.p1.desc">
+                            Création d'une plateforme full-stack reliant clients et freelances.
+                            Gestion des projets et utilisateurs. Backend solide avec Spring Boot et PostgreSQL.
+                        </p>
+                        <ul class="project-tech">
+                            <li>Spring Boot</li>
+                            <li>Angular</li>
+                            <li>PostgreSQL</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="fas fa-id-card-alt project-icon"></i>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <h3 class="project-title" data-i18n="projects.p2.title">Système de présence par reconnaissance
+                            faciale</h3>
+                        <p class="project-subtitle" data-i18n="projects.p2.subtitle">Desktop Application</p>
+                        <p class="project-desc" data-i18n="projects.p2.desc">
+                            Reconnaissance faciale pour l'enregistrement automatique des présences.
+                            Réduction des erreurs manuelles et amélioration du suivi.
+                        </p>
+                        <ul class="project-tech">
+                            <li>Python</li>
+                            <li>PyQt</li>
+                            <li>OpenCV</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <div class="project-header">
+                            <i class="fas fa-notes-medical project-icon"></i>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <h3 class="project-title" data-i18n="projects.p3.title">Système de gestion des patients</h3>
+                        <p class="project-subtitle" data-i18n="projects.p3.subtitle">Desktop Application</p>
+                        <p class="project-desc" data-i18n="projects.p3.desc">
+                            Gestion efficace des dossiers patients, rendez-vous et historique médical.
+                            Opérations CRUD sécurisées.
+                        </p>
+                        <ul class="project-tech">
+                            <li>Java Swing</li>
+                            <li>MySQL</li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section footer-section">
+        <div class="container contact-container">
+            <h2 class="section-title" data-i18n="contact.title">Contactez-moi</h2>
+            <p class="contact-text" data-i18n="contact.text">
+                Intéressé par mon profil ? N'hésitez pas à me contacter pour discuter de nouvelles opportunités.
+            </p>
+
+            <div class="contact-links">
+                <a href="mailto:elmalyari.anas@gmail.com" class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>elmalyari.anas@gmail.com</span>
+                </a>
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+212 605 197 666</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Marrakech, Maroc</span>
+                </div>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/El-Malyari-Anas" target="_blank" aria-label="GitHub"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/anas-elmalyari-7660352aa/" target="_blank" aria-label="LinkedIn"><i
+                        class="fab fa-linkedin"></i></a>
+            </div>
+
+            <footer class="footer">
+                <p data-i18n="contact.footer">&copy; 2025 Anas El Malyari. All rights reserved.</p>
+            </footer>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
